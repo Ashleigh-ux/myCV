@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    File: index.html
+    Author: Ashleigh Nicholas
+    Description:
+      Personal CV webpage combining Veterinary Physiotherapy experience
+      and Software Development training.
+      Structured with semantic HTML and documented using comments.
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ashleigh Nicholas – CV</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- ===== Header Section ===== -->
+  <header class="container">
+    <h1>Ashleigh Nicholas</h1>
+    <p class="tagline">Veterinary Physiotherapist & Software Development Student</p>
+    <ul class="contacts">
+      <li><strong>Email:</strong> ashleighnicholas770@gmail.com</li>
+      <li><strong>Phone:</strong> 078 490 1962</li>
+      <li><strong>Location:</strong> Bedfordview, Gauteng</li>
+      <li><strong>GitHub:</strong> 
+        <a href="https://github.com/Ashleigh-ux" target="_blank" rel="noopener">Ashleigh-ux</a>
+      </li>
+    </ul>
+  </header>
+
+  <!-- ===== Main Content ===== -->
+  <main class="container">
+
+    <!-- Profile summary -->
+    <section>
+      <h2>Profile</h2>
+      <p>
+        I am a qualified Veterinary Physiotherapist with over five years of clinical experience
+        treating both small and large animals. My work has included managing clinics, training new
+        therapists, and leading rehabilitation programs for companion and working animals.
+        Alongside my professional background, I am studying Software Development to broaden my
+        skills in data management, web development, and digital tools for the veterinary field.
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section>
+      <h2>Skills</h2>
+      <ul class="list-two">
+        <li><strong>Animal Rehabilitation Techniques</strong> – hydrotherapy, orthotics, prosthetics</li>
+        <li>Canine & Equine therapy experience</li>
+        <li>Clinic management and team leadership</li>
+        <li>HTML, CSS, Python (basics) | Git & GitHub workflow</li>
+        <li>Strong administration and report writing skills</li>
+        <li>Computer literate – Academic Information Management (UP 2014)</li>
+      </ul>
+    </section>
+
+    <!-- Experience -->
+    <section>
+      <h2>Experience</h2>
+
+      <article class="card">
+        <h3>Physio Evolution Dubai | Veterinary Physiotherapist & Clinic Manager</h3>
+        <p><em>July 2023 – October 2024</em></p>
+        <p>
+          Managed and treated both canine and equine patients; introduced orthotic and prosthetic solutions;
+          oversaw rehabilitation for 178 Dubai Police canines and royal family animals; supervised a team of therapists.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Animal Health and Hydro | Veterinary Physiotherapist</h3>
+        <p><em>March 2020 – 2023</em></p>
+        <p>
+          Provided hydrotherapy and rehabilitation for small animals; assisted with Equine Librium student blocks;
+          trained new staff and collaborated with multidisciplinary teams.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Ramsay Rehabilitation | Veterinary Physiotherapist</h3>
+        <p><em>Dec 2019 – Feb 2020</em></p>
+        <p>
+          Treated post-surgical patients, performed administrative duties, and prepared veterinary reports.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Clinical Student Placements</h3>
+        <p><em>2018 – 2019</em></p>
+        <p>
+          Shadowed and treated patients at North Rand Animal Clinic, Kragga Kamma Veterinary Hospital,
+          Equine Librium Kyalami, and Animal Health and Hydro. 
+          Participated in pre- and post-show equine treatments at the Nissan Easter Festival.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Software Development Projects | Student Work</h3>
+        <p><em>2024 – Present</em></p>
+        <p>
+          Developing small Python programs and web pages through the HyperionDev Software Development Bootcamp.
+          Focus on clean PEP 8 code, Git version control, and deployment to GitHub Pages.
+        </p>
+      </article>
+    </section>
+
+    <!-- Education -->
+    <section>
+      <h2>Education</h2>
+      <ul>
+        <li><strong>Software Development Bootcamp – HyperionDev</strong> | Ongoing 2025</li>
+        <li><strong>BSc Veterinary Physiotherapy – Equine Librium College</strong> | Completed 2019 (Registered with SAVC)</li>
+        <li><strong>National Senior Certificate – Holy Rosary School for Girls</strong> | 2013</li>
+      </ul>
+    </section>
+
+    <!-- References -->
+    <section>
+      <h2>References</h2>
+      <ul>
+        <li>Candice Ramsay – Ramsay Rehabilitation</li>
+        <li>Dr Tanya Grantham – Animal Health and Hydro</li>
+        <li>Kirsten Christianson – Physio Evolution Dubai</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="container">
+    <p>© <span id="year"></span> Ashleigh Nicholas</p>
+  </footer>
+
+  <!-- JavaScript for live year -->
+  <script>
+    /**
+     * Updates footer year dynamically.
+     * Equivalent of a simple Python function docstring.
+     */
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+/*
+  File: styles.css
+  Author: Ashleigh Nicholas
+  Description:
+    Styling for the personal CV webpage.
+    Uses a pastel pink professional palette with clean layout,
+    soft shadows, and responsive design.
+*/
+
+/* ===== Root Colours ===== */
+:root {
+  --bg: #fff9fb;           /* soft pastel pink background */
+  --text: #3a2a2d;         /* deep neutral text colour */
+  --accent: #e6a1b3;       /* pastel rose pink for headers & accents */
+  --header-bg: #f7c8d5;    /* warm pink header/footer background */
+  --card-bg: #ffffff;      /* white cards for content contrast */
+  --border: #f2a7b8;       /* light border pink */
+  --shadow: rgba(0, 0, 0, 0.08);
+  --muted: #6b5a5f;        /* secondary text */
+  --max-width: 900px;
+  --radius: 14px;
+  --transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+/* ===== Global Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===== Layout Containers ===== */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: var(--header-bg);
+  text-align: center;
+  padding: 3rem 1rem 2rem;
+  border-bottom: 4px solid var(--border);
+  border-radius: 0 0 var(--radius) var(--radius);
+  box-shadow: 0 3px 6px var(--shadow);
+}
+
+h1 {
+  font-size: 2.2rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+
+.tagline {
+  color: #fff;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.contacts {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.2rem;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+/* ===== Headings ===== */
+h2 {
+  color: var(--accent);
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 2px solid var(--accent);
+  display: inline-block;
+  padding-bottom: 3px;
+  font-size: 1.3rem;
+  letter-spacing: 0.5px;
+}
+
+h3 {
+  color: var(--text);
+  font-size: 1.05rem;
+  margin-bottom: 0.3rem;
+}
+
+/* ===== Lists ===== */
+.list-two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.75rem 1rem;
+  padding-left: 1rem;
+}
+
+ul li {
+  margin-bottom: 0.3rem;
+}
+
+/* ===== Section Styling ===== */
+section {
+  margin-bottom: 1.5rem;
+}
+
+/* ===== Cards ===== */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 3px 6px var(--shadow);
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px var(--shadow);
+}
+
+/* ===== Links ===== */
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: var(--header-bg);
+  text-align: center;
+  color: #fff;
+  padding: 1.5rem 0;
+  border-top: 4px solid var(--border);
+  border-radius: var(--radius) var(--radius) 0 0;
+  margin-top: 3rem;
+  box-shadow: 0 -3px 6px var(--shadow);
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 600px) {
+  header {
+    padding: 2rem 1rem;
+  }
+  h1 {
+    font-size: 1.8rem;
+  }
+  .contacts {
+    flex-direction: column;
+    align-items: center;
+  }
+}
